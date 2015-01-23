@@ -1,4 +1,4 @@
-This script aims to communicate the gestural data generated using the [Myo Armband](https://www.thalmic.com/en/myo/)  to [Integra Live](http://www.integralive.org).
+It is a Myo script which aims to communicate the gestural data generated using the [Myo Armband](https://www.thalmic.com/en/myo/)  to [Integra Live](http://www.integralive.org).
 It has been developed by [Balandino Di Donato](http://balandinodidonato.com) as a part of his research work at the [Integra Lab](http://www.bcu.ac.uk/conservatoire/research/research-funded-projects/integra-lab).
 Please visit his website to know more about it: [www.balandinodidonato.com](http://balandinodidonato.com)
 
