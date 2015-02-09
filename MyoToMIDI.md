@@ -1,0 +1,3 @@
+[MyoToMIDI](https://github.com/balandinodidonato/MyoMusic/blob/master/MyoToMIDI/MyoToMIDI.myo) is a Myo script available trough the the [MyoMusic repository](https://github.com/balandinodidonato/MyoMusic), which want to be a starting point of collection of Myo script for musical application.
+
+MyoToMIDI is a script able to extract all Myo data, rescale all of them into MIDI values, therefore in integer values between 0 and 127.
