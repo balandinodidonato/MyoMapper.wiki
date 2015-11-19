@@ -44,16 +44,16 @@ In the table below you can find the correspondence between cc value and Myo para
 OSC port can be changed through the user interface once you have built the application.
 
 
-| OSC tag      | Value                  | Myo parameter          |
-| :---:        | :---:                  | :---:                  |
-| /orientation | 0-1, 0-1, 0-1          | Yaw, Pitch, Roll       |
-| /acc         | 0-1000, 0-1000, 0-1000 | Acc X, Acc Y, Acc Z    |
-| /gyro        | 0-2PI, 0-2PI, 0-2PI    | Gyro X, Gyro Y, Gyro Z |
-| /emgAvg      | 0-1                    | EMG average            |
+| OSC tag      | Value                  | Myo parameter                |
+| :---:        | :---:                  | :---:                        |
+| /orientation | 0-1, 0-1, 0-1          | Yaw, Pitch, Roll             |
+| /acc         | 0-1000, 0-1000, 0-1000 | Acc X, Acc Y, Acc Z          |
+| /gyro        | 0-2PI, 0-2PI, 0-2PI    | Gyro X, Gyro Y, Gyro Z       |
+| /emgAvg      | 0-1                    | EMG average                  |
 | /emg         | 0-1, 0-1, 0-1, ... 0-1 | EMG 1, EMG 2, EMG 3 ... EMG 8|
-| /pose        | 0                      | Pose: Unknown/Rest     |
-| /pose        | 51                     |  Pose: Fist            |
-| /pose        | 102                    | Pose: Fingers Spread   |
-| /pose        | 153                    | Pose: Wave In          |
-| /pose        | 204                    | Pose: Wave Out         |
-| /pose        | 255                    | Pose: Double Tap       |
+| /pose        | `REST`, 0              | Pose: Unknown/Rest           |
+| /pose        | `FIST`, 51             |  Pose: Fist                  |
+| /pose        | `FINGERS_SPREAD`, 102  | Pose: Fingers Spread         |
+| /pose        | `WAVE_IN`, 153         | Pose: Wave In                |
+| /pose        | `WAVE_OUT`, 204        | Pose: Wave Out               |
+| /pose        | `DOUBLE_TAP`, 255      | Pose: Double Tap             |
