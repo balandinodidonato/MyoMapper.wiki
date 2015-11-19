@@ -47,7 +47,7 @@ OSC port can be changed through the sketch *osc.pde* and editing the following c
 `myRemoteLocation = new NetAddress("127.0.0.1",5432); // IP address and Port`
 
 Help:
-`myRemoteLocation = new NetAddress("Address**",Port); // IP address and Port`
+`myRemoteLocation = new NetAddress("Address",Port); // IP address and Port`
 
 | OSC tag      | Value                  | Myo parameter                |
 | :---:        | :---:                  | :---:                        |
