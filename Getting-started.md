@@ -1,0 +1,11 @@
+##Set up MyoMapper
+- Download MyoConnect for [Windows](https://s3.amazonaws.com/thalmicdownloads/windows/1.0.1/Myo+Connect+Installer.exe) or [Mac](https://s3.amazonaws.com/thalmicdownloads/mac/1.0.1/MyoConnect.dmg)
+- Launch [Myo Connect](https://developer.thalmic.com/downloads)
+- Install `unlock.myo`. to do so:
+  - Save [unlock.myo  script](https://raw.githubusercontent.com/balandinodidonato/MyoMapper/master/script/unlockMyo.myo) as text by `Right Click -> Save As` or `CTRL+S` on Windows or `CMD+S` on Mac.
+  - Rename it as `unlock.myo`.
+  - From the MyoConnect: `Application Manager -> +Add -> select unlock.myo`
+  - It is not mandatory, yet it is better if you disable off all others scrips.
+- Connect your Myo armband
+- Verify that the connection is stable and Myo Connect is receiving data
+- Launch MyoMapper
