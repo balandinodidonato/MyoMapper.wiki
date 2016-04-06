@@ -1,5 +1,5 @@
 - Download:
-   - [Processing](https://processing.org/download/)
+   - [Processing *2.2.1*](https://processing.org/download/)
    - The following libraries for Processing:
    - [The midibus](http://www.smallbutdigital.com/themidibus.php)
    - [ControlP5](http://www.sojamo.de/libraries/controlP5/)
