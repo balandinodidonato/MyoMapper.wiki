@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/balandinodidonato/MyoMapper/master/docs/logo.png)
