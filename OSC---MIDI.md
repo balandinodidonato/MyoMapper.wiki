@@ -1,5 +1,3 @@
-## OSC Communication
-
 MyoMapper sends OSC messages at the **port 5432**.
 
 Unfortunately there is no GUI command yet, (I promised to myself to insert this feature in) however it is still possible to do it. All you need to do is:
