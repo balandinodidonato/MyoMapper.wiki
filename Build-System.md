@@ -1,16 +1,16 @@
-Create a folder called MyoMusic.
+Create a folder called MyoMapper.
 
-Open a Terminal and change your directory to the MyoMusic Folder
+Open a Terminal and change your directory to the MyoMapper Folder
 
-`cd <path>/<to>/MyoMusic`
+`cd <path>/<to>/MyoMapper`
 
 Clone the repository
 
-`git clone https://github.com/balandinodidonato/MyoMusic`
+`git clone https://github.com/balandinodidonato/MyoMapper`
 
 Open the MyoMusic.pde file
 
-`open MyoMusic/MyoMusic.pde`
+`open MyoMusic/MyoMapper.pde`
 
 Once the Processing Sketch came up
 
