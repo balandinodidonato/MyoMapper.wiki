@@ -1,5 +1,0 @@
-- [Processing](https://processing.org/download/)
-- The following libraries for Processing:
-- [The midibus](http://www.smallbutdigital.com/themidibus.php)
-- [ControlP5](http://www.sojamo.de/libraries/controlP5/)
-- [Myo For Processing](https://github.com/nok/myo-processing)
