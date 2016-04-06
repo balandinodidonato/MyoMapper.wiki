@@ -1,4 +1,3 @@
-##Set up MyoMapper
 - Download MyoConnect for [Windows](https://s3.amazonaws.com/thalmicdownloads/windows/1.0.1/Myo+Connect+Installer.exe) or [Mac](https://s3.amazonaws.com/thalmicdownloads/mac/1.0.1/MyoConnect.dmg)
 - Launch [Myo Connect](https://developer.thalmic.com/downloads)
 - Install `unlock.myo`. to do so:
