@@ -1,5 +1,7 @@
-MyoMusic, is a tool to convert and rescale raw data from the Myo and to send them to musical applications (Eg. [Integra Live](http://www.integralive.org), [Pd](https://puredata.info), [Max/MSP](https://cycling74.com/products/max/)) through OSC and/or MIDI protocol.
+MyoMapper is an <a href="https://opensource.org/">open-source</a> <a href="https://www.myo.com/">Myo</a> to <a href="http://opensoundcontrol.org/">OSC</a> and <a href="https://www.midi.org/">MIDI</a> bridge to send data to third audio softwares (Eg. <a href="http://www.integralive.org/">Integra Live</a>, <a href="https://puredata.info/">Pd</a>, <a href="https://cycling74.com/products/max/">Max/MSP</a>).
 
-It has been developed by [Balandino Di Donato](http://www.balandinodidonato.com) at [Integra Lab](http://www.integra.io/lab).
+<a href="https://github.com/balandinodidonato/MyoMapper/releases"><strong>DOWNLOAD MyoMapper</strong> </a> or also HACK IT by editing the <a href="https://github.com/balandinodidonato/MyoMapper">source code</a>. All the documentation can be found <a href="https://github.com/balandinodidonato/MyoMapper/wiki">here</a>.
 
-MyoMusic's demos are available [here](https://vimeo.com/album/3313801). 
+Of course do not forget to film your performance realised with MyoMapper and show me what did realise with it.
+
+Myo Mapper has been developed as a part of <a href="http://www.balandinodidonato.com/">Balandino's</a> research conducted at <a href="http://www.integra.io/lab">Integra Lab</a>.
