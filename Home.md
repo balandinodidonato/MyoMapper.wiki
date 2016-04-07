@@ -1,5 +1,6 @@
-MyoMapper is an open-source application to manage and send [Myo](https://www.myo.com/) data to any audio and visual software (eg. [Integra Live](http://www.integralive.org/), [Pd](https://puredata.info/), [Max](https://cycling74.com/products/max/), [Ableton](https://www.ableton.com/en/), [Logic](http://www.apple.com/uk/logic-pro/), [ProTools](https://www.avid.com/en/pro-tools), [Processing](ttps://processing.org/), [Arcaos](https://www.arkaos.net/)) able to receive [OSC](http://opensoundcontrol.org/) and [MIDI](https://www.midi.org/) messages.
+MyoMapper is an <a href="https://opensource.org/">open-source</a> application to manage and send <a href="https://www.myo.com/">Myo</a> data to any audio and visual software able to receive <a href="http://opensoundcontrol.org/">OSC</a> and <a href="https://www.midi.org/">MIDI</a> messages.
+With MyoMapper you can also send Myo data to any hardware with embedded MIDI connection through a MIDI I/O interface.
 
-[Download MyoMapper](https://github.com/balandinodidonato/MyoMapper/releases) or hack it by editing the available <a href="https://github.com/balandinodidonato/MyoMapper">source code</a>.
+[Download MyoMapper](https://github.com/balandinodidonato/MyoMapper/releases) and get it started with <a href="https://github.com/balandinodidonato/MyoMapper/tree/master/examples">examples</a> for <a href="https://puredata.info/">Pd</a> and <a href="https://cycling74.com/products/max/">Max</a>; or hack it by editing the available <a href="https://github.com/balandinodidonato/MyoMapper">source code</a>.
 
 <img src="https://raw.githubusercontent.com/balandinodidonato/MyoMapper/documentatation/docs/MyoMapper.png" width="600" alt="MyoMapper-EMG" />
