@@ -4,6 +4,6 @@
   - [**Play sounds through your hand movements**](https://github.com/balandinodidonato/MyoMapper/wiki/2.-Getting-started#play-sounds-through-your-hand-movements)
 - [**OSC & MIDI**](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI)
   - [Connections](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#connections)
-  - 
+  - [Mapping](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#osc-mapping)
 - [**Build MyoMapper**](https://github.com/balandinodidonato/MyoMapper/wiki/4.-Build-MyoMapper)
 - [**License**](https://github.com/balandinodidonato/MyoMapper/wiki/5.-License)
