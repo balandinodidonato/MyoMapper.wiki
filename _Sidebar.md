@@ -1,4 +1,5 @@
-- [**Home**](https://github.com/balandinodidonato/MyoMapper/wiki/1.--Install-MyoMapper)
+- [**Home**](https://github.com/balandinodidonato/MyoMapper/wiki)
+- [**Install MyoMapper**](https://github.com/balandinodidonato/MyoMapper/wiki/1.-Install-MyoMapper)
 - [**Getting started**](https://github.com/balandinodidonato/MyoMapper/wiki/2.-Getting-started)
   - [The GUI](https://github.com/balandinodidonato/MyoMapper/wiki/2.-Getting-started#the-gui)
   - [Play sounds through your hand movements](https://github.com/balandinodidonato/MyoMapper/wiki/2.-Getting-started#play-sounds-through-your-hand-movements)
