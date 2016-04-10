@@ -1,5 +1,5 @@
 - [**Home**](https://github.com/balandinodidonato/MyoMapper/wiki)
-- [**Install MyoMapper**](https://github.com/balandinodidonato/MyoMapper/wiki/1.-Install-MyoMapper)
+- [**Install Myo Mapper**](https://github.com/balandinodidonato/MyoMapper/wiki/1.-Install-MyoMapper)
 - [**Getting started**](https://github.com/balandinodidonato/MyoMapper/wiki/2.-Getting-started)
   - [The GUI](https://github.com/balandinodidonato/MyoMapper/wiki/2.-Getting-started#the-gui)
   - [Play sounds through your hand movements](https://github.com/balandinodidonato/MyoMapper/wiki/2.-Getting-started#play-sounds-through-your-hand-movements)
@@ -8,5 +8,5 @@
   - [OSC Mapping](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#osc-mapping)
   - [MIDI Connection](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#midi-connection)
   - [MIDI Mapping](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#midi-mapping)
-- [**Build MyoMapper**](https://github.com/balandinodidonato/MyoMapper/wiki/4.-Build-MyoMapper)
+- [**Build Myo Mapper**](https://github.com/balandinodidonato/MyoMapper/wiki/4.-Build-MyoMapper)
 - [**License**](https://github.com/balandinodidonato/MyoMapper/wiki/5.-License)
