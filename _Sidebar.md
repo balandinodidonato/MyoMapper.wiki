@@ -1,6 +1,6 @@
 - [**Home**](https://github.com/balandinodidonato/Myo-Mapper/wiki)
 - [**Install Myo Mapper**](https://github.com/balandinodidonato/MyoMapper/wiki/1.-Install-Myo-Mapper)
 - [**Getting started**](https://github.com/balandinodidonato/MyoMapper/wiki/2.-Getting-started)
-- [**OSC Communication**](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI)
+- [**OSC Communication**](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-Communication)
 - [**Build Myo Mapper**](https://github.com/balandinodidonato/MyoMapper/wiki/4.-Build-Myo-Mapper)
 - [**License**](https://github.com/balandinodidonato/MyoMapper/wiki/5.-License)
