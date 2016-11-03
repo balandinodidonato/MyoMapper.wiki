@@ -4,7 +4,5 @@
 - [**OSC & MIDI**](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI)
   - [OSC Connection](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#osc-connection)
   - [OSC Mapping](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#osc-mapping)
-  - [MIDI Connection](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#midi-connection)
-  - [MIDI Mapping](https://github.com/balandinodidonato/MyoMapper/wiki/3.-OSC-&-MIDI#midi-mapping)
 - [**Build Myo Mapper**](https://github.com/balandinodidonato/MyoMapper/wiki/4.-Build-Myo-Mapper)
 - [**License**](https://github.com/balandinodidonato/MyoMapper/wiki/5.-License)
