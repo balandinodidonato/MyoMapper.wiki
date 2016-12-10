@@ -1,7 +1,7 @@
 - Launch [Myo Connect](https://developer.thalmic.com/downloads)
 - Connect your Myo armband
 - Verify that the connection is stable and Myo Connect is receiving data
-- Launch MyoMapper
+- Launch Myo Mapper
 - Select the Myo
 
 To map multiple Myos, launch a second Myo Mapper's instance and select a different Myo. To do so:
