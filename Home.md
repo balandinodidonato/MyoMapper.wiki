@@ -1,7 +1,9 @@
-MyoMapper, is an application to convert and rescale raw data from the Myo and to send them to musical applications through OSC and/or MIDI protocol.
+# Myo Mapper
+Myo Mapper maps[Myo armband](https://www.myo.com) data into Open Sound Control (OSC) messages. Moreover, it rescales, centre and extracts features from Myo raw data.
 
-It has been developed by [Balandino Di Donato](http://www.balandinodidonato.com) and [Jamie Bullock](http://jamiebullock.com/) at [Integra Lab](http://www.integra.io/lab).
+Myo Mapper is developed by [Balandino Di Donato](http://www.balandinodidonato.com)at [Integra Lab](http://www.integra.io/lab).
 
-[**DOWNLOAD MyoMapper**](https://github.com/balandinodidonato/MyoMapper/releases)
+### Acknowledgments
+- [Jamie Bullock](http://jamiebullock.com/), developer
 
-[Myo Mapper receiver for Pd](https://github.com/balandinodidonato/MyoMapper/tree/master/examples/Pd)
+### [**DOWNLOAD**](https://github.com/balandinodidonato/MyoMapper/releases)
