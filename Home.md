@@ -4,6 +4,6 @@ Myo Mapper is developed by [Balandino Di Donato](http://www.balandinodidonato.co
 
 ### [**DOWNLOAD**](https://github.com/balandinodidonato/MyoMapper/releases)
 
-## Acknowledgments
+### Acknowledgments
 - [Jamie Bullock](http://jamiebullock.com/), developer
 
