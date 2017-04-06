@@ -1,10 +1,12 @@
+## Build For macOS
+
 ### Requirements
 
 - [X Code](https://developer.apple.com/xcode/)
-- [Myo Framework for Mac](https://developer.thalmic.com/downloads)
+- [Myo SDK for Mac](https://developer.thalmic.com/downloads)
 - [JUCE](https://www.juce.com/get-juce)
 
-### Build process
+### Process
 
 - Move the Myo framework into `~/Library/Frameworks`.
 
@@ -20,5 +22,43 @@
 - Verify that all modules are linked by clicking `config` -> `modules`
 - Click `Save Project and Open in IDE`
 - Build App
+
+
+## Build For Windows
+
+### Requirements
+- [Microsoft Visual Studio Community 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48146)
+- [Myo SDK for Windows](https://developer.thalmic.com/downloads)
+- [JUCE](https://www.juce.com/get-juce)
+
+### Process
+
+
+1. Link Libraries
+
+- Copy [path]\myo-sdk-win-0.9.0\bin\myo32.dll into C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin
+
+`move [path]\myo-sdk-win-0.9.0\bin\myo32.dll C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin`
+
+- Copy [path]\myo-sdk-win-0.9.0\bin\myo64.dll into C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin
+
+`move [path]\myo-sdk-win-0.9.0\bin\myo64.dll C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin`
+
+- Copy [path]\myo-sdk-win-0.9.0\myo-sdk-win-0.9.0\include\myo into C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include
+
+`move [path]\myo-sdk-win-0.9.0\myo-sdk-win-0.9.0\include\myo C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include`
+
+- Copy [path]\myo-sdk-win-0.9.0\myo-sdk-win-0.9.0\lib\myo32.lib into C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\lib
+
+`move [path]\myo-sdk-win-0.9.0\myo-sdk-win-0.9.0\lib\myo32.lib C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\lib`
+
+- Copy JUCE into C:\Program Files\JUCE\
+
+`move [path]\JUCE C:\Program Files\JUCE\`
+
+
+2. Open Myo Mapper.jucer with Projucer. Check all modules are linked by clicking *Config* -> *Myo Mapper*.
+3. Select *Visual Studio 2015* -> *Save and Open in IDE*.
+4. Compile Myo Mapper into Visual Studio Community 2015.
 
 If any issue, please [report and issue](https://github.com/balandinodidonato/MyoMapper/issues) or [email the developer](info@balandinodidonato.com).
