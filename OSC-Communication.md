@@ -6,22 +6,24 @@ Myo Mapper initially sends OSC messages to the port 5432 and receive messages at
 | :---:                            | :---:                                                   | :---:                          |:---:                      |
 | `/myo+id/orientation/scaled`     | Yaw Scaled, Pitch Scaled, Roll Scaled                   | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
 | `/myo+id/orientation/raw`        | Yaw, Pitch, Roll                                        | `float`; `float`; `float`      | `-PI, PI`; `-PI, PI`; `-PI, PI` |
-| `/myo+id/orientation/scaledFod`         | Yaw Scaled WfL, Pitch Scaled WfL, Roll Scaled WfL       | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`      |
+| `/myo+id/orientation/scaledWfL`         | Yaw Scaled WfL, Pitch Scaled WfL, Roll Scaled WfL       | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`      |
 | `/myo+id/orientation/quaternion`         | x, y, z, w       | `float`; `float`; `float`; `float`     | `0, 1`; `0, 1`; `0, 1`; `0, 1`      |
 | `/myo+id/acceleration/raw`       | Acc. x, Acc. y, Acc. z                                  | `float`; `float`; `float`      | `-16, 16`; `-16, 16`; `-16, 16` |
-| `/myo+id/acceleration/rawFod`    | Acc. x WfL, Acc. y WfL, Acc. z WfL                      | `float`; `float`; `float`      | `-16, 16`; `-16, 16`; `-16, 16` |
+| `/myo+id/acceleration/rawWfL`    | Acc. x WfL, Acc. y WfL, Acc. z WfL                      | `float`; `float`; `float`      | `-16, 16`; `-16, 16`; `-16, 16` |
 | `/myo+id/acceleration/scaled`    | Acc. x Scaled, Acc. y Scaled, Acc. z Scaled             | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
-| `/myo+id/acceleration/scaledFod` | Acc. x Scaled WfL, Acc. y Scaled WfL, Acc. z Scaled WfL | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
+| `/myo+id/acceleration/scaledWfL` | Acc. x Scaled WfL, Acc. y Scaled WfL, Acc. z Scaled WfL | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
 | `/myo+id/gyro/raw`               | Gyro X, Gyro Y, Gyro Z                                  | `float`; `float`; `float`      | `-2000, 2000`; `-2000, 2000`; `-2000, 2000` |
 | `/myo+id/gyro/rawWfL`            | Gyro x WfL, Gyro y WfL, Gyro z WfL                      | `float`; `float`; `float`      | `-2000, 2000`; `-2000, 2000`; `-2000, 2000` |
 | `/myo+id/gyro/scaled`            | Gyro x Scaled, Gyro y Scaled, Gyro z Scaled             | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
-| `/myo+id/gyro/scaledFod`         | Gyro x Scaled WfL, Gyro y Scaled WfL, Gyro z Scaled WfL | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
+| `/myo+id/gyro/scaledWfL`         | Gyro x Scaled WfL, Gyro y Scaled WfL, Gyro z Scaled WfL | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
 | `/myo+id/EMG/mav`                | EMGs Mean Absolute Value                                | `float`                        | `0, 1`                          |
-| `/myo+id/EMG/mavFod`             | EMGs Mean Absolute Value WfL                            | `float`                        | `0, 1` |
+| `/myo+id/EMG/mavWfL`             | EMGs Mean Absolute Value WfL                            | `float`                        | `0, 1` |
 | `/myo+id/EMG/scaled`             | EMG 1 Scaled, EMG 2 Scaled ... EMG 8 Scaled             | `float`; `float`; ... `float`  | `0, 1`; `0, 1` ... `0, 1`        |
 | `/myo+id/EMG/scaledAbs`          | EMG 1 Scaled Abs, EMG 2 Scaled Abs ... EMG 8 Scaled Abs | `float`; `float`; ... `float`  | `0, 1`; `0, 1` ... `0, 1`        |
 | `/myo+id/EMG/raw`                | EMG 1, EMG 2 ... EMG 8                                  | `int`; `int`; ... `int`        | `-127, 128`; `-127, 128` ... `-127, 128`   |
 | `/myo+id/pose`                   | Hand pose                                               | `int`; `string`                | `-1, 5` ; `"unknown", "rest",  "fist", "fingerSpread", "waveIn", "waveOut", "doubleTap"`        |
+| `/myo+id/All`               | Yaw Scaled, Pitch Scaled, Roll Scaled, Yaw Scaled WL, Pitch Scaled WL, Roll Scaled WL, Acc. x, Acc. y, Acc. z, Acc. x WL, Acc. y WL, Acc. z WL, Gyro X, Gyro Y, Gyro Z, Gyro X WL, Gyro Y WL, Gyro Z WL, EMGs Mean Absolute Value, EMGs Mean Absolute Value WL, EMG 1 Scaled, EMG 2 Scaled, EMG 3 Scaled, EMG 4 Scaled, EMG 5 Scaled, EMG 6 Scaled, EMG 7 Scaled, EMG 8 Scaled | `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float`; `float` | `0, 1`; `0, 1`; `0, 1`; `0, 1`; `0, 1`; `0, 1`; `-PI, PI`; `-PI, PI`; `-PI, PI`; `0, PI`,`0, PI`,`0, PI`; `-1000, 1000`; `-1000, 1000`; `-1000, 1000`; `0, 1000`; `0, 1000`; `0, 1000`; `0, 1`; `0, 1`; `0, 1`; `0, 1`; `0, 1`; `0, 1`; `0, 1`; `0, 1`; `0, 1`; `0, 1` |
+| `/wek/inputs`  |Yaw Scaled, Pitch Scaled, Roll Scaled, Acc. x Scaled, Acc. y Scaled, Acc. z Scaled, Gyro x Scaled, Gyro y Scaled, Gyro z Scaled, EMGs Mean Absolute Value, EMGs Mean Absolute Value WfL |  `float`; `float`; ... , `float` | `0, 1`; `0, 1` ... `0, 1` |
 
 ## Accepted OSC messages
 
