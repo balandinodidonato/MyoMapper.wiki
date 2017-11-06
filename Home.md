@@ -1,4 +1,4 @@
-Myo Mapper maps [Myo armband](https://www.myo.com) data into Open Sound Control (OSC) messages.
+Myo Mapper is a free and open source cross-platform application, written using [JUCE](https://juce.com), to map [Myo armband](https://www.myo.com) data to OSC messages. Myo Mapper represents a “quick and easy” solution for experimenting without requiring any programming knowledge.
 
 ### [**Web Page**](http://www.balandinodidonato.com/myomapper/) - [**DOWNLOAD**](https://github.com/balandinodidonato/MyoMapper/releases)
 
