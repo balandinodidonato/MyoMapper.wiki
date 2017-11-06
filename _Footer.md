@@ -1,1 +1,1 @@
-[Myo Mapper](http://www.balandinodidonato.com/myomapper/)
+[**Myo Mapper Page**](http://www.balandinodidonato.com/myomapper/) - [**DOWNLOAD**](https://github.com/balandinodidonato/MyoMapper/releases)
