@@ -1,7 +1,6 @@
 Myo Mapper maps [Myo armband](https://www.myo.com) data into Open Sound Control (OSC) messages.
 
-### [**Web Page**](http://www.balandinodidonato.com/myomapper/)
-### [**DOWNLOAD**](https://github.com/balandinodidonato/MyoMapper/releases)
+### [**Web Page**](http://www.balandinodidonato.com/myomapper/) - [**DOWNLOAD**](https://github.com/balandinodidonato/MyoMapper/releases)
 
 ## Key Features
 - Easy-calibration to overcome yaw data drift (Nymoen et al. 2015) 
