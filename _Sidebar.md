@@ -2,4 +2,5 @@
 - [**Get started**](https://github.com/balandinodidonato/MyoMapper/wiki/Get-started)
 - [**OSC Communication**](https://github.com/balandinodidonato/MyoMapper/wiki/OSC-Communication)
 - [**Build Myo Mapper**](https://github.com/balandinodidonato/MyoMapper/wiki/Build-Myo-Mapper)
+- [**Acknowledgements**](https://github.com/balandinodidonato/MyoMapper/wiki/Acknowledgements)
 - [**License**](https://github.com/balandinodidonato/MyoMapper/wiki/License)
