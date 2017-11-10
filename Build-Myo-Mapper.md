@@ -70,7 +70,7 @@
 
 ### Process
 - Rename downloaded Myo SDK to `MyoSDK`
-- Create the folder `C:/SDK` and move the renamed myo SDK into here
+- Create the folder `C:/SDK` and move the renamed Myo SDK into this folder
 - Open `Myo Maper.jucer` with the Projucer
 - Select **Visual Studio 2017** as the exporter
 - Press **Save and Open in IDE**
