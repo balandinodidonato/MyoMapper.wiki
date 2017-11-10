@@ -61,4 +61,18 @@
 3. Select *Visual Studio 2015* -> *Save and Open in IDE*.
 4. Compile Myo Mapper into Visual Studio Community 2015.
 
+## Build Develop Branch for Windows 10 (Beta)
+
+### Requirements
+- [Visual Studio 2017](https://www.visualstudio.com/downloads/)
+- [JUCE 5](https://juce.com/get-juce)
+- [Myo SDK for Windows](https://developer.thalmic.com/downloads)
+
+### Process
+- Create the folder `C:/SDK` and move the myo SDK into here
+- Open `Myo Maper.jucer` with the Projucer
+- Select **Visual Studio 2017** as the exporter
+- Press **Save and Open in IDE**
+- Build **Myo Mapper** in the opened **Visual Studio 2017** project
+
 If any issue, please [report and issue](https://github.com/balandinodidonato/MyoMapper/issues) or [email the developer](info@balandinodidonato.com).
