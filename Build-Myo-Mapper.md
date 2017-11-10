@@ -75,4 +75,4 @@
 - Press **Save and Open in IDE**
 - Build **Myo Mapper** in the opened **Visual Studio 2017** project
 
-If any issue, please [report and issue](https://github.com/balandinodidonato/MyoMapper/issues) or [email the developer](info@balandinodidonato.com).
+If you have any issues, please [report an issue](https://github.com/balandinodidonato/MyoMapper/issues) or [contact the developer](info@balandinodidonato.com).
