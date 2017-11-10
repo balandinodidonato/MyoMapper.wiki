@@ -69,7 +69,8 @@
 - [Myo SDK for Windows](https://developer.thalmic.com/downloads)
 
 ### Process
-- Create the folder `C:/SDK` and move the myo SDK into here
+- Rename downloaded Myo SDK to `MyoSDK`
+- Create the folder `C:/SDK` and move the renamed myo SDK into here
 - Open `Myo Maper.jucer` with the Projucer
 - Select **Visual Studio 2017** as the exporter
 - Press **Save and Open in IDE**
