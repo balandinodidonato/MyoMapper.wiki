@@ -35,6 +35,12 @@ Myo Mapper initially sends OSC messages to the port 5432 and receive messages at
 | `/myoID/emg/scaled/abs/mav/min` | EMGs Mav F.O.D.'s Min | `float` | `0,1` |
 | `/myoID/pose`                   | Hand pose                                               | `int`; `string`                | `-1, 5` ; `"unknown", "rest",  "fist", "fingerSpread", "waveIn", "waveOut", "doubleTap"`        |
 
+
+## OSC messages to Wekinator
+To facilitate the Myo data streaming to [Wekinator](http://www.wekinator.org/), Myo Mapper also sends an OSC message through the port 6448, with the tag `/myoX` where `X` is the Myo number. 
+
+You can add values to this message by selecting the data through the _To Weki_ toggles. All data are listed in the message in the same order they are selected.
+
 ## Accepted OSC messages
 
 **NB:**
