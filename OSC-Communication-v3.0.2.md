@@ -51,8 +51,8 @@ myoValue = the value which has to be processed. It has to be a `String` which va
 | :---:                        | :---:      | :---:                     |  :---:                                                 |
 | `/myoID/vibrate`            | `String`   | `short`; `medium`; `long` | Makes the Myo vibrate for a short, medium or long time |
 | `/myoID/myoValue/centre`    | `String`   | `centre`                  | Centre the current value within the set range          |
-| `/myoID/myoValue/inMin`    | `float`    |  `0`; `1`                 | Set the lowest outgoing value                          |
-| `/myoID/myoValue/inMax`    | `float`    |  `0`; `1`                 | Set the highest outgoing value                         |
+| `/myoID/myoValue/inMin`    | `float`    |  `0`; `1`                 | Set the lowest incoming value                          |
+| `/myoID/myoValue/inMax`    | `float`    |  `0`; `1`                 | Set the highest incoming value                         |
 | `/myoID/myoValue/outMin`    | `float`    |  `0`; `1`                 | Set the lowest outgoing value                          |
 | `/myoID/myoValue/outMax`    | `float`    |  `0`; `1`                 | Set the highest outgoing value                         |
 | `/myoID/myoValue/reverse`   | `int`      |  `0`; `1`                 | Reverse the current value                              |
