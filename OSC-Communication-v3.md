@@ -45,7 +45,7 @@ You can add values to this message by selecting the data through the _To Weki_ t
 
 **NB:**
 id = the value which indicates the selected Myo. It has to be an `int`; which value can be `1`; `2`; `3`; `4`.
-myoValue = the value which has to be processed. It has to be a `String` which value can be `yaw`; `pitch`; `roll`; `mav`.
+myoValue = the value which has to be processed. It has to be a `String` which value can be `yaw`; `pitch`; `roll`.
 
 | OSC tag                      | Value Type | Range                     | Functions                                              |
 | :---:                        | :---:      | :---:                     |  :---:                                                 |
