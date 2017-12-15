@@ -49,7 +49,6 @@ myoValue = the value which has to be processed. It has to be a `String` which va
 
 | OSC tag                      | Value Type | Range                     | Functions                                              |
 | :---:                        | :---:      | :---:                     |  :---:                                                 |
-| `/myoID/vibrate`            | `String`   | `short`; `medium`; `long` | Makes the Myo vibrate for a short, medium or long time |
 | `/myoID/myoValue/centre`    | `String`   | `centre`                  | Centre the current value within the set range          |
 | `/myoID/myoValue/inMin`    | `float`    |  `0`; `1`                 | Set the lowest incoming value                          |
 | `/myoID/myoValue/inMax`    | `float`    |  `0`; `1`                 | Set the highest incoming value                         |
