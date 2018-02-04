@@ -61,7 +61,7 @@
 3. Select *Visual Studio 2015* -> *Save and Open in IDE*.
 4. Compile Myo Mapper into Visual Studio Community 2015.
 
-## Build Develop Branch for Windows 10 (Beta)
+## Build Develop Branch for Windows 10
 
 ### Requirements
 - [Visual Studio 2017](https://www.visualstudio.com/downloads/)
