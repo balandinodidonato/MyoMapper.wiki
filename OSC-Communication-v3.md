@@ -13,20 +13,20 @@ Myo Mapper initially sends OSC messages to the port 5432 and receive messages at
 | `/myoID/acceleration/raw`       | Acc. x, Acc. y, Acc. z                                  | `float`; `float`; `float`      | `-16, 16`; `-16, 16`; `-16, 16` |
 | `/myoID/acceleration/raw/fod`    | Acc. x F.O.D., Acc. y F.O.D., Acc. z F.O.D.                      | `float`; `float`; `float`      | `-16, 16`; `-16, 16`; `-16, 16` |
 | `/myoID/acceleration/scaled`    | Acc. x Scaled, Acc. y Scaled, Acc. z Scaled             | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
-| `/myoID/acceleration/scaled/fod` | Acc. x Scaled F.O.D., Acc. y Scaled F.O.D., Acc. z Scaled F.O.D. | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
-| `/myoID/acceleration/scaled/fod/mavg` | Acc. x Scaled F.O.D.'s Mavg, Acc. y Scaled F.O.D.'s Mavg, Acc. z Scaled F.O.D.'s Mavg | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
+| `/myoID/acceleration/scaled/fod` | Acc. x Scaled F.O.D., Acc. y Scaled F.O.D., Acc. z Scaled F.O.D. | `float`; `float`; `float`      | `-1, 1`; `-1, 1`; `-, 1`    |
+| `/myoID/acceleration/scaled/fod/mavg` | Acc. x Scaled F.O.D.'s Mavg, Acc. y Scaled F.O.D.'s Mavg, Acc. z Scaled F.O.D.'s Mavg | `float`; `float`; `float`      | `-1, 1`; `-1, 1`; `-1, 1`    |
 | `/myoID/gyro/raw`               | Gyro X, Gyro Y, Gyro Z                                  | `float`; `float`; `float`      | `-2000, 2000`; `-2000, 2000`; `-2000, 2000` |
 | `/myoID/gyro/raw/fod`            | Gyro x F.O.D., Gyro y F.O.D., Gyro z F.O.D.                      | `float`; `float`; `float`      | `-2000, 2000`; `-2000, 2000`; `-2000, 2000` |
 | `/myoID/gyro/scaled`            | Gyro x Scaled, Gyro y Scaled, Gyro z Scaled             | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
 | `/myoID/gyro/scaled/abs`            | Gyro x Scaled Abs, Gyro y Scaled Abs, Gyro z Scaled Abs            | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
 | `/myoID/gyro/scaled/fod`         | Gyro x Scaled F.O.D., Gyro y Scaled F.O.D., Gyro z Scaled F.O.D. | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
-| `/myoID/gyro/scaled/fod/aavg`         | Gyro x Scaled F.O.D. Mavg, Gyro y Scaled F.O.D. Mavg, Gyro z Scaled F.O.D. Mavg | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
+| `/myoID/gyro/scaled/fod/mavg`         | Gyro x Scaled F.O.D. Mavg, Gyro y Scaled F.O.D. Mavg, Gyro z Scaled F.O.D. Mavg | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
 | `/myoID/emg/scaled/abs/mav`                | EMGs Mean Absolute Value                                | `float`                        | `0, 1`                          |
 | `/emg/scaled/abs/mav/fod`             | EMGs Mean Absolute Value F.O.D.                            | `float`                        | `0, 1` |
 | `/myoID/EMG/raw`                | EMG 1, EMG 2 ... EMG 8                                  | `int`; `int`; ... `int`        | `-127, 128`; `-127, 128` ... `-127, 128`   |
-| `/myoID/EMG/raw/zcr`                | EMG 1's Zcr, EMG 2's Zcr, ... EMG 8's Zcr,                                  | `int`; `int`; ... `int`        | `0, ∞`; `-127, ∞` ... `-127, ∞`   |
-| `/myoID/EMG/raw/zcr/mavg`                | EMG 1 Zcr's Mavg, EMG 2 Zcr's Mavg, ... EMG 8 Zcr's Mavg,                                  | `int`; `int`; ... `int`        | `0, ∞`; `-127, ∞` ... `-127, ∞`   |
-| `/myoID/emg/scaled`             | EMG 1 Scaled, EMG 2 Scaled ... EMG 8 Scaled             | `float`; `float`; ... `float`  | `0, 1`; `0, 1` ... `0, 1`        |
+| `/myoID/EMG/raw/zcr`                | EMG 1's Zcr, EMG 2's Zcr, ... EMG 8's Zcr,                                  | `int`; `int`; ... `int`        | `0, ∞`; `0, ∞` ... `0, ∞`   |
+| `/myoID/EMG/raw/zcr/mavg`                | EMG 1 Zcr's Mavg, EMG 2 Zcr's Mavg, ... EMG 8 Zcr's Mavg,                                  | `int`; `int`; ... `int`        | `0, ∞`; `0, ∞` ... `0, ∞`   |
+| `/myoID/emg/scaled`             | EMG 1 Scaled, EMG 2 Scaled ... EMG 8 Scaled             | `float`; `float`; ... `float`  | `-1, 1`; `-1, 1` ... `-1, 1`        |
 | `/myoID/emg/scaled/min`             | EMG 1 Scaled's Min, EMG 2 Scaled's Min ... EMG 8 Scaled's Min             | `float`; `float`; ... `float`  | `0, 1`; `0, 1` ... `0, 1`        |
 | `/myoID/emg/scaled/max`             | EMG 1 Scaled's Max, EMG 2 Scaled's Max ... EMG 8 Scaled's Max             | `float`; `float`; ... `float`  | `0, 1`; `0, 1` ... `0, 1`        |
 | `/myoID/emg/scaled/fod`             | EMG 1 Scaled F.O.D., EMG 2 Scaled F.O.D. ... EMG 8 Scaled F.O.D.             | `float`; `float`; ... `float`  | `0, 1`; `0, 1` ... `0, 1`        |
