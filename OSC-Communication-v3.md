@@ -11,7 +11,7 @@ Myo Mapper initially sends OSC messages to the port 5432 and receive messages at
 | `/myoID/orientation/scaled/acceleration`         | Scaled Yaw's acceleration, Scaled Pitch's acceleration, Scaled Roll's acceleration       | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`      |
 | `/myoID/orientation/quaternion`         | x, y, z, w       | `float`; `float`; `float`; `float`     | `0, 1`; `0, 1`; `0, 1`; `0, 1`      |
 | `/myoID/acceleration/raw`       | Acc. x, Acc. y, Acc. z                                  | `float`; `float`; `float`      | `-16, 16`; `-16, 16`; `-16, 16` |
-| `/myoID/acceleration/fod`    | Acc. x F.O.D., Acc. y F.O.D., Acc. z F.O.D.                      | `float`; `float`; `float`      | `-16, 16`; `-16, 16`; `-16, 16` |
+| `/myoID/acceleration/raw/fod`    | Acc. x F.O.D., Acc. y F.O.D., Acc. z F.O.D.                      | `float`; `float`; `float`      | `-16, 16`; `-16, 16`; `-16, 16` |
 | `/myoID/acceleration/scaled`    | Acc. x Scaled, Acc. y Scaled, Acc. z Scaled             | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
 | `/myoID/acceleration/scaled/fod` | Acc. x Scaled F.O.D., Acc. y Scaled F.O.D., Acc. z Scaled F.O.D. | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
 | `/myoID/acceleration/scaled/fod/mavg` | Acc. x Scaled F.O.D.'s Mavg, Acc. y Scaled F.O.D.'s Mavg, Acc. z Scaled F.O.D.'s Mavg | `float`; `float`; `float`      | `0, 1`; `0, 1`; `0, 1`    |
