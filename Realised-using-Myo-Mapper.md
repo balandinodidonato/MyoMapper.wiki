@@ -17,6 +17,7 @@
 ## Academic Papers
 - Bergsland, A., Saue, S. and Stokke, P., 2019. VIBRA-Technical and Artistic Issues in an Interactive Dance Project.
 - da Rosa, T.B., Gibet, S. and Larboulette, C., 2020, July. Elemental: a Gesturally Controlled System to Perform Meteorological Sounds. In NIME 2020.
+- Brown, D., Nash, C. and Mitchell, T., 2018. Simple mappings, expressive movement: a qualitative investigation into the end-user mapping design of experienced mid-air musicians. Digital Creativity, 29(2-3), pp.129-148.
 - Di Donato, B., and Bullock, J., Tanaka, A., (2018) and Myo Mapper: a Myo armband to OSC mapper. Proceedings of the International Conference on New Interfaces for Musical Expression (NIME). pages 138-143. Blacksburg, Virginia, USA.
 - Di Donato, B., Dooley, J., Hockman, J., Bullock, J., and Hall, S. (2017) MyoSpat: a hand-gesture controlled system for sound and light projections manipulation. Proceedings of the International Computer Music Conference (ICMC), Shanghai, China.
 - Di Donato, B., Dooley, J. and Coccioli, L., 2019. HarpCI, empowering performers to control and transform harp sounds in live performance. Contemporary Music Review, 38(6), pp.667-686.
@@ -24,7 +25,6 @@
 - Bullock, J. and Di Donato, B. (2016) Approaches to Visualising the Spatial Position of ‘Sound-objects’. Proceedings of the Electronic Visualisation and the Arts (EVA 2016), London, UK. 10.14236/ewic/EVA2016.4
 - Michailidis, T., Dooley, J., Granieri, N. and Di Donato, B., 2018. Improvising through the senses: a performance approach with the indirect use of technology. Digital Creativity, 29(2-3), pp.149-164.
 - Portovedo, H., Lopes, P.F., Mendes, R. and Gala, T., 2021. HASGS: Five Years of Reduced Augmented Evolution.
+- Roman, S.D., 2020. The design and evaluation of the Gyroshuffle-A real-time quantised rhythmic instrument (Master's thesis).
 - Thorn, S.D., 2019, March. Transference: a hybrid computational system for improvised violin Performance. In Proceedings of the Thirteenth International Conference on Tangible, Embedded, and Embodied Interaction (pp. 541-546).
 - Theremin, M.A., Chance Encounters: Implementing an Interactive Performance System for Theremin, Myo Armband, and Video.
-- 
-
